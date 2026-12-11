@@ -1,7 +1,8 @@
 [
   {
-    "android_id": "180cd5b606195b66",
-    "enabled": true,
-    "expirydate": "31-12-2026"
+    "device_id": "180cd5b606195b66"
+  },
+  {
+    "device_id": "ANDROID_ID_2"
   }
 ]

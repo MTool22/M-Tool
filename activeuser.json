@@ -1,5 +1,6 @@
-{
-  "key": "MTOOL-001-ABC",
-  "active": true,
-  "device_id": "ANDROID_ID_CUA_KHACH"
-}
+[
+  {
+    "key": "MTOOL-001-ABC",
+    "active": true
+  }
+]

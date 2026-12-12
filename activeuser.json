@@ -1,5 +1,14 @@
 [
-  "TA001",
-  "TA003",
-  "TA004"
+  {
+    "device_id": "180cd5b606195b66",
+    "key": "TA001",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true
+  },
+  {
+    "device_id": "ANDROID_ID_KHACH_2",
+    "key": "TA002",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true
+  }
 ]

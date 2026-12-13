@@ -1,7 +1,5 @@
-[
-  {
-    "key": "MTOOL-001-ABC",
-    "active": true,
-    "device_id": ""
-  }
-]
+
+{
+  "payload": "WwogIHsKICAgICJrZXkiOiAiTVRPT0wtMDAxLUFCQyIsCiAgICAiYWN0aXZlIjogdHJ1ZSwKICAgICJkZXZpY2VfaWQiOiAiIgogIH0KXQo=",
+  "signature": "jx+0sRZRivHJ2z6gcou5ppNBOp8cyBpRw8Sf4LJPbfkWYBX8qtz2mJFeKy377Mmfv3SM42GpYLEHIwnhfv6JDEwPsyg/q+ej6FoFDV56/B84Q1Gi49hNaq1cW5qmyAWdLcrPD82P8t4EMvbpgtkil0YPjI1tcZ2wgyOE2LxLxeEdDr8lBUx0nDvGKAvilasmT6Ji3VfRJbwZFvTvhc+eEFqjCEKzF7g6frHgrDFKBTktinhUMQzNrfFR5IF+A+f9SUWvM2fO6V5ciySFTotGa99fyw7C+au+XkLeVMuWoSxftdAa1LCndc7ucsDGnELa/GOT535qp2W2wUfw9LcqKw=="
+}
